@@ -1,0 +1,7 @@
+GLOBAL,Electric,YES
+GLOBAL,Water,YES
+GLOBAL,Internet,YES
+GLOBAL,Telecommunications,YES
+GLOBAL,Food/Groceries,NO
+GLOBAL,Rent,NO
+GLOBAL,Others,NO

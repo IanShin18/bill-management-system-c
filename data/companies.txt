@@ -1,0 +1,15 @@
+Electric,Meralco,PUBLIC
+Electric,Visayan Electric (VECO),PUBLIC
+Electric,Davao Light,PUBLIC
+Electric,Cebu Electric Cooperative (CEBECO),PUBLIC
+Water,Manila Water,PUBLIC
+Water,Maynilad Water,PUBLIC
+Water,MCWD,PUBLIC
+Water,Baguio Water District,PUBLIC
+Water,Davao City Water District,PUBLIC
+Internet,PLDT,PUBLIC
+Internet,Converge ICT,PUBLIC
+Internet,Globe At Home,PUBLIC
+Telecommunications,Smart Communications,PUBLIC
+Telecommunications,Globe Telecom,PUBLIC
+Others,Other Company,PUBLIC

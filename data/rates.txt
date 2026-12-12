@@ -1,0 +1,14 @@
+Electric,Meralco,Generation Charge,7.12
+Electric,Meralco,Transmission Charge,0.94
+Electric,Meralco,Distribution Charge,1.15
+Electric,Meralco,VAT,12
+Electric,Visayan Electric (VECO),Generation Charge,6.95
+Electric,Visayan Electric (VECO),Transmission Charge,0.88
+Electric,Visayan Electric (VECO),Distribution Charge,0.98
+Electric,Visayan Electric (VECO),VAT,12
+Water,Manila Water,Basic Charge,25.00
+Water,Manila Water,Sewerage Charge,10.00
+Water,Manila Water,VAT,12
+Water,Maynilad Water,Basic Charge,24.50
+Water,Maynilad Water,Sewerage Charge,10.00
+Water,Maynilad Water,VAT,12
