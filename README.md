@@ -80,7 +80,7 @@ Included companies: Meralco, Visayan Electric (VECO), Davao Light, CEBECO, Manil
 
 ## Author
 
-Dane Ian Alvarez, BSIT (Software Engineering), Cebu Technological University – Main Campus
+Dane Ian Alvarez, BSIT
 
 ## License
 
